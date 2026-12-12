@@ -10,5 +10,6 @@ Simple, private Android apps. Each link downloads the newest signed APK from tha
 | [Radio](https://github.com/jayveerraj/Radio) | Internet radio with over 50,000 stations | [Radio.apk](https://github.com/jayveerraj/Radio/releases/latest/download/Radio.apk) |
 | [MusicPlayer](https://github.com/jayveerraj/MusicPlayer) | Simple, rational music player | [MusicPlayer.apk](https://github.com/jayveerraj/MusicPlayer/releases/latest/download/MusicPlayer.apk) |
 | [TV](https://github.com/jayveerraj/TV) | Live TV for Indian Gujarati, Hindi and English channels | [TV.apk](https://github.com/jayveerraj/TV/releases/latest/download/TV.apk) |
+| [PrivacyShield](https://github.com/jayveerraj/PrivacyShield) | Ad blocker, app tracker protection and network log for all apps | [PrivacyShield.apk](https://github.com/jayveerraj/PrivacyShield/releases/latest/download/PrivacyShield.apk) |
 
 All apps are also listed at [jayveerraj.github.io/apps](https://jayveerraj.github.io/apps/).
